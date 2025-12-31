@@ -1,0 +1,38 @@
+.footerContainer {
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    height: 200px;
+    padding: 30px;
+    gap:30px;
+
+
+    @media only screen and (max-width: 600px) {
+        height: 150px;
+        padding: 10px;
+    }
+
+    &__info {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        @media only screen and (max-width: 600px) {
+            width: 60%;
+        }
+    }
+
+    &__links {
+        display: flex;
+        flex-direction: row;
+        width: 70%;
+        gap: 50px;
+
+        @media only screen and (max-width: 600px) {
+            flex-direction: column;
+            gap: 5px;
+            width: 30%;
+        }
+    }
+}

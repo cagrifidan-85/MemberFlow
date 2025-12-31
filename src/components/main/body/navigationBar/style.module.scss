@@ -1,0 +1,56 @@
+.navigationBar {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+
+  &__logo {
+    width: 100%;
+    background-position: center center;
+    background-size: cover;
+  }
+
+  &__greeting {
+    position: relative;
+    color: black;
+
+    &TextOnImage {
+      position: absolute;
+      right: 30%;
+      left: 20%;
+      top: 60%;
+      color: black;
+
+
+      @media only screen and (max-width: 900px) {
+        right: 30%;
+        left: 5%;
+        top: 30%;
+      }
+      @media only screen and (max-width: 600px) {
+        right: 30%;
+        left: 5%;
+        top: -5%;
+      }
+     
+    }
+  }
+
+  &__menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    background-color: black;
+    color: white;
+    gap: 10px;
+
+    @media only screen and (max-width: 1000px) {
+      align-items: center;
+    }
+
+    &Item {
+      display: flex;
+      gap: 5px;
+    }
+  }
+}

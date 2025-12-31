@@ -1,0 +1,29 @@
+.containerBody {
+  height: 100vh;
+  overflow: hidden;
+  overflow-y: auto;
+
+  &__info {
+    display: flex;
+    padding: 30px;
+    color: #ffffff;
+    gap: 40px;
+
+    @media only screen and (min-width: 1000px) {
+      height: 500px;
+    }
+  }
+
+  &__items {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 30px;
+    row-gap: 30px;
+    column-gap: 30px;
+
+    @media only screen and (max-width: 600px) {
+      grid-template-columns: auto;
+      padding: 30px;
+    }
+  }
+}
